@@ -10,13 +10,13 @@
   org.clojure/data.json {:mvn/version "2.5.2"}
 
   ;; 0.1.23 carries the diff walk (domain.walk Stops) frame-message ships.
-  io.github.hive-agi/hive-carto-flow {:mvn/version "0.1.27"}
+  io.github.hive-agi/hive-carto-flow {:mvn/version "0.1.28"}
   ;; 0.1.11 carries the keyed panel repaint. The Vim runtime this addon
   ;; extracts IS this artifact's, so the pin decides what a user's Vim runs.
-  io.github.hive-agi/hive-vessel {:mvn/version "0.2.3"}
-  io.github.hive-agi/hive-addon {:mvn/version "1.1.13"}
-  io.github.hive-agi/hive-events {:mvn/version "0.6.1"}
-  io.github.hive-agi/hive-dsl {:mvn/version "0.6.2"}}
+  io.github.hive-agi/hive-vessel {:mvn/version "0.2.4"}
+  io.github.hive-agi/hive-addon {:mvn/version "1.1.14"}
+  io.github.hive-agi/hive-events {:mvn/version "0.6.2"}
+  io.github.hive-agi/hive-dsl {:mvn/version "0.7.2"}}
 
  :aliases
  {:test {:extra-paths ["test"]
@@ -24,5 +24,5 @@
 
   :dev {:extra-paths ["test"]}
 
-  :build {:deps {io.github.hive-agi/hive-build {:mvn/version "0.3.3"}}
+  :build {:deps {io.github.hive-agi/hive-build {:mvn/version "0.3.5"}}
           :ns-default hive-build.api}}}
