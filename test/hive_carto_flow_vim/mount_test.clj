@@ -53,7 +53,9 @@
           "the port file names the live port")
       (testing "no Vim yet: the frame is kept, not lost"
         (t/mutate! :carto.mutation/intent ["src/a.clj"])
-        (is (= :degraded (get-in (addon/health flow) [:details :presenters :vim]))))
+        ;; Core records a frame on its timeline writer, so the presenter turns
+        ;; degraded shortly after the mutation, not within the call.
+        (is (t/eventually #(= :degraded (get-in (addon/health flow) [:details :presenters :vim])))))
       (let [vim (t/fake-vim port #{:carto-flow/timeline})]
         (try
           (testing "handshake, greeting and backlog replay"
@@ -115,7 +117,7 @@
               "lowering degrades to hive-vessel's own panel")
           (is (empty? (t/ingest-messages vim)) "and never calls the absent plugin")
           (is (empty? (t/calls-of vim "carto_flow#hello")))
-          (is (= :live (get-in (addon/health flow) [:details :presenters :vim])))
+          (is (t/eventually #(= :live (get-in (addon/health flow) [:details :presenters :vim]))))
           (finally (t/close-vim! vim))))
       (finally
         (mount/teardown! host (:order report))
