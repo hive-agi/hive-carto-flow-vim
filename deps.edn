@@ -6,7 +6,7 @@
  :mvn/repos {"hive-gitea" {:url "https://gitea.hive-mcp.com/api/packages/hive-agi/maven"}}
 
  :deps
- {org.clojure/clojure {:mvn/version "1.12.6"}
+ {org.clojure/clojure {:mvn/version "1.12.8"}
   org.clojure/data.json {:mvn/version "2.5.2"}
 
   ;; 0.1.23 carries the diff walk (domain.walk Stops) frame-message ships.
