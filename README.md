@@ -1,5 +1,14 @@
 # Carto Flow for Vim
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-carto-flow-vim.svg)](https://clojars.org/io.github.hive-agi/hive-carto-flow-vim)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-carto-flow-vim)](https://cljdoc.org/d/io.github.hive-agi/hive-carto-flow-vim/CURRENT)
+[![release](https://github.com/hive-agi/hive-carto-flow-vim/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-carto-flow-vim/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 The `hive.carto-flow.vim` IAddon, MIT. It is the Vim vessel extension of
 `hive.carto-flow`: it registers the presenter `:vim` on the core timeline and
 shows every Carto operation frame in a Vim buffer.
